@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/profile.json
+data/rooms.db
+my-website/
+.streamlit/secrets.toml
+data/users.json
+data/users/
